@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <main>
+        <h1>ติดต่อเรา</h1>
+        <form action="#" method="POST">
+            <fieldset>
+                <legend>แบบฟอร์มติดต่อ</legend>
+
+                <label for="name">ชื่อ</label>
+                <input type="text" id="name" name="name" required /><br /><br />
+
+                <label for="email">อีเมล</label>
+                <input type="email" id="email" name="email" required /><br /><br />
+
+                <label for="topic">หัวข้อ</label>
+                <select id="topic" name="topic">
+                    <option value="question">สอบถามทั่วไป</option>
+                    <option value="complaint">แจ้งปัญหา</option>
+                </select><br /><br />
+
+                <label for="phone">เบอร์โทรศัพท์</label>
+                <input type="tel" id="phone" name="phone" placeholder="0812345678" pattern="0[0-9]{9}" maxlength="10"
+                    required /><br /><br />
+
+                <label for="message">ข้อความ</label>
+                <textarea id="message" name="message" rows="5" required></textarea><br /><br />
+
+            </fieldset>
+
+            <button type="submit">ส่งข้อความ</button>
+            <button type="button" aria-label="ปิดแบบฟอร์มติดต่อ">×</button>
+        </form>
+    </main>
+</body>

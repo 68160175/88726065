@@ -1,0 +1,65 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-size: 1rem;
+}
+
+.site-title {
+font-size: 2rem;
+  color: #061986;
+  text-align: center;
+}
+
+.menu {
+  display: flex;
+  gap: 24px;
+  justify-content: center;
+  padding: 16px;
+  background-color: #2c3e50;
+}
+
+.menu a {
+  color: white;
+  text-decoration: none;
+}
+
+.menu a:hover,
+.menu a:focus {
+  color: orange;
+}
+
+.skill-cards {
+  display: flex;
+  gap: 16px;
+  list-style: none;
+  padding: 0;
+}
+
+.skill-card {
+  flex: 1;
+  border: 1px solid #ccc;
+  padding: 20px;
+  text-align: center;
+}
+
+.emphasize {
+    font-weight: bold;
+    font-size: 18px;
+    font-family: "Sarabun", sans-serif;
+  }
+
+body {
+    font-size: 18px;
+    font-family: "Sarabun", sans-serif;
+}
+
+table {
+    border: 1px solid black;
+}
+
+section {
+    border: 1px solid rgb(255, 255, 255);
+}
+
